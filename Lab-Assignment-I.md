@@ -2,7 +2,7 @@
 
 Name: Nagulapati Rohith Kumar, Class ID: 16
 
-Name: Nageswara Rao Nandigama, Class ID: 17
+Name: Nageswara Rao Nandigam, Class ID: 17
 
 ***
 
