@@ -53,7 +53,7 @@ Classify the images collected from videos or dataset(for your project) using the
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-2%20Assignment/documentation/classification/dtclassifier.png)
 
 
-Compare and contrast their accuracies.
+# Compare and contrast their accuracies.
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-2%20Assignment/documentation/classification/comparision.png)
 
