@@ -16,11 +16,12 @@ Build a simple application to give the summary of a video(choose three videos re
 
 ### Video2 Summary results:
 
-![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-2%20Assignment/documentation/video%203.PNG)
+![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-2%20Assignment/documentation/summ2.PNG)
+
 
 ### Video3 Annotation results:
 
-![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-2%20Assignment/documentation/summ2.PNG)
+![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-2%20Assignment/documentation/video%203.PNG)
 
 ### Video3 Summary results:
 
