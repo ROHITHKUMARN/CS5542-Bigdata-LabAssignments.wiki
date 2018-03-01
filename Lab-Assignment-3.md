@@ -7,35 +7,43 @@ Name: Nageswara Rao Nandigam, 17
 Objective: Application to demonstrate our own fuzzy classification results for various classification algorithms 
 like Naïve Bayes, Decision Tree and Random Forest
 
+### Code snippet to show how to display fuzzy prediction results:
+
+![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/fuzzy.png)
+
 ##  Decision Tree:
 
-### Code snippet to show how to display fuzzy prediction results:
+### Code snippet to build Decision Tree model with the below parameters
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/dtmodel.png)
 
-### Code snippet to build Decision Tree model with the below parameters
+### Decision Tree Fuzzy Results
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/dt.PNG)
 
 ##  Naive Bayes:
 
-### Code snippet to show how to display fuzzy prediction results:
+### Code snippet to build Naive Bayes model with the below parameters
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/nbmodel.png)
 
-### Code snippet to build Naive Bayes model with the below parameters
+### Naive Bayes Fuzzy Results
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/nb.PNG)
 
 ##  Random Forest:
 
-### Code snippet to show how to display fuzzy prediction results:
+### Code snippet to build Random Forest model with the below parameters
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/rfmodel.png)
 
-### Code snippet to build Random Forest model with the below parameters
+### Random Forest Fuzzy Results
 
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/rf.PNG)
+
+## 2.Application built using Clarifai API:
+
+Objective: The objective of the application is to get fuzzy classification for the selected image using Clarifai API
 
 ### Generated Clarifai API Key
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/clarifai.png)
