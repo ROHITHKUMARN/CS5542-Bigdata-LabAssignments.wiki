@@ -59,5 +59,7 @@ Objective: The objective of the application is to get fuzzy classification for t
 ![](https://github.com/ROHITHKUMARN/CS5542-Bigdata-LabAssignments/blob/master/Lab-3%20Assignment/Documentation/2.jpeg)
 
 ## Resources referred:
+
 Class Tutorials
+
 https://github.com/Clarifai/clarifai-android-starter
