@@ -4,11 +4,9 @@ Rohith Kumar Nagulapati, 16
 
 Nageswara Rao Nandigam, 17
 
-## Question:
+link to source code: [source](https://github.com/ROHITHKUMARN/cs5542-assignments/tree/master/lab%20assignment-5)
 
 ### Convolutional Neural Network
-
-## Answers
 
 Dataset: We used MNIST dataset to build CNN model which is one dataset used for our project evaluation
 
