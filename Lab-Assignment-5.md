@@ -82,3 +82,10 @@ report accuracy. Provide TensorBoardvisualizations for Training, weights, loss e
 
 ![](https://github.com/ROHITHKUMARN/CS5542-BigDataAnalytics-RohithKumar/blob/master/ICP-10/documentations/Screen%20Shot%202018-03-22%20at%205.52.30%20PM.png)
 
+### CNN-Web for Image Classification
+
+![](https://github.com/ROHITHKUMARN/cs5542-assignments/blob/master/lab%20assignment-5/documentation/imageurl.png)
+
+![](https://github.com/ROHITHKUMARN/cs5542-assignments/blob/master/lab%20assignment-5/documentation/application_screenshot.png)
+
+![](https://github.com/ROHITHKUMARN/cs5542-assignments/blob/master/lab%20assignment-5/documentation/prediction.png)
